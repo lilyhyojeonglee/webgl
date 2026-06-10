@@ -1,0 +1,83 @@
+I want to build a small but impressive Design Engineer portfolio project for an EliseAI interview.
+
+Goal:
+Create a polished Three.js / WebGL interactive landing-page section that demonstrates advanced frontend craft, visual polish, motion design, and product thinking.
+
+Context:
+EliseAI builds AI agents for housing and healthcare workflows. The role values React, TypeScript, design systems, Figma-to-code, accessibility, responsive layout, performance, micro-interactions, and bonus experience with three.js/WebGL/GSAP.
+
+Project concept:
+Build an interactive “AI Workflow Orb” hero section.
+
+The scene should visualize an AI agent coordinating workflows:
+- A central glowing orb represents the AI agent.
+- Smaller nodes orbit around it representing user tasks:
+  - Schedule tour
+  - Sign lease
+  - Submit maintenance request
+  - Book appointment
+  - Complete intake form
+  - Message provider
+- Lines connect the nodes to the central orb.
+- On hover/click, each node reveals a small UI card explaining the task.
+- The animation should feel smooth, premium, and purposeful, not gimmicky.
+
+Tech requirements:
+- React + TypeScript
+- Vite or Next.js
+- Three.js
+- @react-three/fiber
+- @react-three/drei
+- Optional: GSAP or Framer Motion for UI transitions
+- TailwindCSS for layout and UI
+- Clean component architecture
+
+Please generate the full project plan and implementation.
+
+Include:
+1. Folder structure
+2. Installation commands
+3. Component breakdown
+4. Three.js scene setup
+5. Responsive layout
+6. Hover/click interactions
+7. Accessible fallback for users who prefer reduced motion
+8. Performance considerations
+9. Design system tokens for spacing, colors, type, radius, and shadows
+10. Clean production-ready code
+
+Components to create:
+- App
+- HeroSection
+- WorkflowOrbScene
+- WorkflowNode
+- InfoCard
+- FeaturePanel
+- usePrefersReducedMotion
+- workflowData.ts
+
+Design direction:
+- Dark premium background
+- Subtle gradients
+- Soft glow effects
+- Smooth easing
+- Minimal futuristic interface
+- Enterprise SaaS feel
+- Avoid looking like a random crypto/NFT animation
+- The animation should support the product message: AI reducing workflow complexity
+
+Important constraints:
+- Do not over-engineer.
+- Prioritize interview-ready polish over excessive features.
+- Make the code readable enough that I can explain it in an interview.
+- Add comments only where the Three.js/WebGL logic is non-obvious.
+- Keep accessibility in mind.
+- Ensure it works on desktop and mobile.
+- Ensure performance is stable.
+
+After building it, also create:
+1. A short README explaining the project
+2. A 60-second interview explanation
+3. A “what I learned” section
+4. A list of possible interviewer follow-up questions
+5. Suggestions for how to extend it with GSAP, shaders, or scroll-based animation later

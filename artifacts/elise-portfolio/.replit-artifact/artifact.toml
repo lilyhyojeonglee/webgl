@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "AI Workflow Orb — EliseAI Portfolio"
+version = "1.0.0"
+id = "artifacts/elise-portfolio"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20510
+
+[services.development]
+run = "pnpm --filter @workspace/elise-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/elise-portfolio", "run", "build" ]
+publicDir = "artifacts/elise-portfolio/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20510"
+BASE_PATH = "/"
